@@ -26,7 +26,7 @@ If you’re working from a specific board, paste its Motherboard link and ask Cl
 
 ## Review a rough cut before sending V1
 
-- **Windows (0.15.7).** Ask Claude “Analyze a video from my PC.” Choose your export in the browser, then click **Analyze selected video**.
+- **Windows.** Ask Claude “Analyze a video from my PC.” Choose your export in the browser, then click **Analyze selected video**.
 - **Mac.** Open **Configure → Connected folders** in the Motherboard extension settings and add your exports folder. Give Claude the file path and ask it to analyze the video.
 
 The clip you choose goes to Shortscut’s Gemini service for analysis. Local clips can be up to 30 minutes and 2,000 MiB each. Keep Claude open, then ask about the same cut.
@@ -36,6 +36,19 @@ At what timestamp can a viewer first tell what the product does?
 Give me two specific trims or shot swaps that would get us there
 sooner. For each one, tell me where to cut and what to move.
 ```
+
+## Inspect a fast cut frame by frame
+
+Open a saved reference or analyze a local clip. On Windows, choose the clip in the browser, click **Analyze selected video** and keep Claude Desktop open for follow-up questions about that selection.
+
+```text
+Find the fast sequence of drawings. Search the saved visual observations
+and on-screen text to locate it, then show the source frames around the
+first change. Give me the first and last frame of each drawing you can
+identify and how long it stays on screen. Flag any image you’re unsure of.
+```
+
+Claude can inspect up to five seconds of available source footage at a time. Ask it to continue with the next range for a longer sequence.
 
 ## Turn a reference into an editing guide
 
