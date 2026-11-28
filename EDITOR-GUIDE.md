@@ -26,7 +26,7 @@ If you’re working from a specific board, paste its Motherboard link and ask Cl
 
 ## Review a rough cut before sending V1
 
-- **Windows (0.15.7 or later).** Ask Claude “Analyze a video from my PC.” Choose your export in the browser, then click **Analyze selected video**.
+- **Windows (0.15.7).** Ask Claude “Analyze a video from my PC.” Choose your export in the browser, then click **Analyze selected video**.
 - **Mac.** Open **Configure → Connected folders** in the Motherboard extension settings and add your exports folder. Give Claude the file path and ask it to analyze the video.
 
 The clip you choose goes to Shortscut’s Gemini service for analysis. Local clips can be up to 30 minutes and 2,000 MiB each. Keep Claude open, then ask about the same cut.

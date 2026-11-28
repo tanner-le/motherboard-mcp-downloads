@@ -2,13 +2,19 @@
 
 Motherboard is Shortscut’s video reference library. Use it in Claude Desktop to save a social post, find a reference for your next edit, or get timestamped feedback on a rough cut.
 
-**[Download Motherboard 0.15.7 for Windows and Mac (.mcpb)](https://github.com/tanner-le/motherboard-mcp-downloads/releases/download/v0.15.7/Motherboard-0.15.7.mcpb)** · [Prerelease notes](https://github.com/tanner-le/motherboard-mcp-downloads/releases/tag/v0.15.7) · [Editor’s guide](EDITOR-GUIDE.md)
+| Claude Desktop | Installer |
+| --- | --- |
+| Mac (Apple Silicon and Intel) | [Download Motherboard 0.16.0 for Mac](https://github.com/tanner-le/motherboard-mcp-downloads/releases/download/v0.16.0/Motherboard-0.16.0.mcpb) |
+| Windows | [Download Motherboard 0.15.7 for Windows](https://github.com/tanner-le/motherboard-mcp-downloads/releases/download/v0.15.7/Motherboard-0.15.7.mcpb) |
+
+Mac 0.16.0 adds searchable on-screen text, visual observations and frame-by-frame inspection for saved references. Windows 0.15.7 includes the file picker for analyzing a clip from your PC. [Mac release notes](https://github.com/tanner-le/motherboard-mcp-downloads/releases/tag/v0.16.0) · [Windows release notes](https://github.com/tanner-le/motherboard-mcp-downloads/releases/tag/v0.15.7)
 
 ## Install
 
-1. Download the `.mcpb` file above. In Claude Desktop, open **Settings → Desktop app** and select **Manage** next to **Extensions**.
+1. Download the `.mcpb` for your operating system above. In Claude Desktop, open **Settings → Desktop app** and select **Manage** next to **Extensions**.
 2. Open **Advanced settings → Install Extension** and choose the downloaded file.
-3. Select **Continue with Google** and sign in with your Shortscut work account. When you see **Connected to Claude**, open a new chat.
+3. On a fresh Mac install, open the extension’s **Configure** settings, enter `https://mthrbrd.vercel.app` in **Motherboard URL** and click **Save**.
+4. Select **Continue with Google** and sign in with your Shortscut work account. When you see **Connected to Claude**, open a new chat.
 
 ## Editor quickstart
 
@@ -43,6 +49,6 @@ The clip you choose goes to Shortscut’s Gemini service for analysis. Each loca
 
 ### If you get stuck
 
-- **Sign-in tab didn’t open?** Select **Open sign-in in this browser** on the setup page.
+- **Windows sign-in tab didn’t open?** Select **Open sign-in in this browser** on the setup page.
 - **Windows file picker didn’t open?** Ask Claude “Give me the picker link for my current job.”
 - **Still waiting on a clip?** Ask Claude “Check my current video job.”
