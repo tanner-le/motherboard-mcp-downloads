@@ -50,6 +50,17 @@ identify and how long it stays on screen. Flag any image you’re unsure of.
 
 Claude can inspect up to five seconds of available source footage at a time. Ask it to continue with the next range for a longer sequence.
 
+## Identify the song in a saved video
+
+Open a newly analyzed reference and ask Claude about its soundtrack.
+
+```text
+Which song did Motherboard recognize in this edit? Give me the title,
+artist and each time it was heard so I can play those moments.
+```
+
+Motherboard checks samples from the original soundtrack and a copy with vocals reduced. The times show where a match was heard. A short cue elsewhere in the edit can go unrecognized. Web and the Motherboard Mac app show the same credits in **Music**, with buttons to play each sample.
+
 ## Turn a reference into an editing guide
 
 Start with a reference you’ve analyzed. To study sound design closely, use the local-video steps above with a copy of the clip.

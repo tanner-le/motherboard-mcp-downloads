@@ -2,9 +2,9 @@
 
 Motherboard is Shortscut’s video reference library. Use it in Claude Desktop to save a social post, find a reference for your next edit, or get timestamped feedback on a rough cut.
 
-**[Download Motherboard 0.16.1 for Windows and Mac (.mcpb)](https://github.com/tanner-le/motherboard-mcp-downloads/releases/download/v0.16.1/Motherboard-0.16.1.mcpb)** · [Release notes](https://github.com/tanner-le/motherboard-mcp-downloads/releases/tag/v0.16.1) · [Editor’s guide](EDITOR-GUIDE.md)
+**[Download Motherboard 0.16.2 for Windows and Mac (.mcpb)](https://github.com/tanner-le/motherboard-mcp-downloads/releases/download/v0.16.2/Motherboard-0.16.2.mcpb)** · [Release notes](https://github.com/tanner-le/motherboard-mcp-downloads/releases/tag/v0.16.2) · [Editor’s guide](EDITOR-GUIDE.md)
 
-The same installer works on Windows x64 and on Apple Silicon and Intel Macs. You can search on-screen text in saved analyses, inspect a short sequence frame by frame, or ask for a detailed read of a saved reference.
+The same installer works on Windows x64 and on Apple Silicon and Intel Macs. For a newly analyzed saved video, ask Claude which song Motherboard heard and where to play it. You can search on-screen text in saved analyses, inspect a short sequence frame by frame, or ask for a detailed read of a saved reference.
 
 ## Install
 
@@ -31,6 +31,7 @@ Paste the post link, creator handle, or script lines alongside your prompt. For 
 | **Save a social reference** | “Save this post to my Motherboard library. Break down the first 10 seconds shot by shot and link me to the saved video.” Paste a TikTok, Instagram, YouTube, or X link. |
 | **Review a rough cut** | “When can a viewer first see what the product does? Give me two trims or shot swaps that would bring that moment forward, with timestamps.” |
 | **Inspect a fast cut** | “Find the drawing sequence in this reference. Show the frames around the first cut and tell me how many frames each image stays on screen.” |
+| **Identify the music** | “Which song did Motherboard recognize in this saved video? Give me the artist and the timestamps where you heard it.” |
 | **Study pacing and sound** | “Walk me through the first 15 seconds of this reference. Which cuts land on a word, a beat, or a movement? Give me two ideas to try in my edit.” For a close listen, share a local copy of the reference first. |
 | **Match B-roll to voiceover** | “For each script line below, find the matching moment in this screen recording. Give me the in and out times, and flag any shot I still need to record.” |
 | **Research a creator** | “Find up to three posts from this creator on TikTok or Instagram that beat their usual views. Link each post and describe how it opens.” |
