@@ -2,9 +2,11 @@
 
 Motherboard is Shortscut’s video reference library. Use it in Claude Desktop to save a social post, find a reference for your next edit, or get timestamped feedback on a rough cut.
 
-**[Download Motherboard 0.16.2 for Windows and Mac (.mcpb)](https://github.com/tanner-le/motherboard-mcp-downloads/releases/download/v0.16.2/Motherboard-0.16.2.mcpb)** · [Release notes](https://github.com/tanner-le/motherboard-mcp-downloads/releases/tag/v0.16.2) · [Editor’s guide](EDITOR-GUIDE.md)
+**[Download Motherboard 0.22.0 for Windows and Mac (.mcpb)](https://github.com/tanner-le/motherboard-mcp-downloads/releases/download/v0.22.0/Motherboard-0.22.0.mcpb)** · [Release notes](https://github.com/tanner-le/motherboard-mcp-downloads/releases/tag/v0.22.0) · [Editor’s guide](EDITOR-GUIDE.md)
 
-The same installer works on Windows x64 and on Apple Silicon and Intel Macs. For a newly analyzed saved video, ask Claude which song Motherboard heard and where to play it. You can search on-screen text in saved analyses, inspect a short sequence frame by frame, or ask for a detailed read of a saved reference.
+The same installer works on Windows x64 and on Apple Silicon and Intel Macs. You need a Shortscut work account to connect. If you already use Motherboard, open the new file, choose **Update** and restart Claude Desktop.
+
+In 0.22.0 you can find a spoken line in a saved video, compare a cut with the original and check a possible replay frame by frame. If a search gets interrupted, ask Claude to check its status before starting another one.
 
 ## Install
 
@@ -29,6 +31,7 @@ Paste the post link, creator handle, or script lines alongside your prompt. For 
 | What you want to do | Ask Claude |
 | --- | --- |
 | **Save a social reference** | “Save this post to my Motherboard library. Break down the first 10 seconds shot by shot and link me to the saved video.” Paste a TikTok, Instagram, YouTube, or X link. |
+| **Compare two cuts** | “Compare the export to the original around the jump. Show me the frames on either side and flag anything you can’t verify.” |
 | **Review a rough cut** | “When can a viewer first see what the product does? Give me two trims or shot swaps that would bring that moment forward, with timestamps.” |
 | **Inspect a fast cut** | “Find the drawing sequence in this reference. Show the frames around the first cut and tell me how many frames each image stays on screen.” |
 | **Identify the music** | “Which song did Motherboard recognize in this saved video? Give me the artist and the timestamps where you heard it.” |
